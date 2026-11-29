@@ -1,0 +1,10 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+streamlit==1.51.0
+pandas==2.3.3
+plotly==6.4.0
+requests==2.32.5
+rdkit==2025.9.5
+admet-ai==2.0.1
+chemprop==2.2.2
+lightning==2.6.0
+torch==2.8.0+cpu

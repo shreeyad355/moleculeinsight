@@ -1,0 +1,5 @@
+name,smiles
+Aspirin,CC(=O)Oc1ccccc1C(=O)O
+Curcumin,COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O
+Caffeine,Cn1c(=O)c2c(ncn2C)n(C)c1=O
+Paracetamol,CC(=O)Nc1ccc(O)cc1
